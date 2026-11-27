@@ -18,4 +18,4 @@
 SeatGuard runs exclusively on Atlassian Forge infrastructure and does not transmit, store, or process customer data outside Atlassian Cloud. See our [Privacy Policy](./PRIVACY_POLICY.md) for full details.
 
 ## Support
-Need help, found a bug, or have a feature request? Open a ticket on our [Support Portal (GitHub Issues)](https://github.com/SEU-USUARIO/seatguard-support/issues).
+Need help, found a bug, or have a feature request? Open a ticket on our [Support Portal (GitHub Issues)](https://github.com/mcsimioni/seatguard-support/issues).
